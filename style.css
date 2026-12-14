@@ -61,6 +61,44 @@ nav a:hover, .logo:hover{
     text-decoration:none;
     color: #fff;
 }
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-right: 30px;
+}
+
+.dropbtn {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #433a29;
+    min-width: 115px;
+    z-index: 100;
+}
+
+.dropdown-content a {
+    display: block;
+    padding:  2px;
+    padding-left: 1px;
+    color: #aba29c;
+    text-decoration: none;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #5a4e3b;
+}
+
+.dropdown:hover .dropdown-content,
+.dropdown:focus-within .dropdown-content {
+    display: block;
+}
+
 .hero-section {
     background-color: #433a29;
     color: #aba29c;
