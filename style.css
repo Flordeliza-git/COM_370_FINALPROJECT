@@ -68,6 +68,19 @@ nav a:hover, .logo:hover{
     color: #fff;
 }
 
+.weblink {
+  color: #433a29;
+}
+
+.weblink:hover {
+    text-decoration: none;
+    color:#fff;
+    transition: .5s ease;
+}
+.weblink:active {
+  color: #ffffff;
+}
+
 .dropdown {
     position: relative;
     display: inline-block;
